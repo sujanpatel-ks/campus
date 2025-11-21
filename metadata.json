@@ -1,0 +1,8 @@
+{
+  "name": "SmartCampus ERP",
+  "description": "A production-grade Smart Campus ERP frontend featuring student management, event tracking with geofencing, finance overview, and AI-driven analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
